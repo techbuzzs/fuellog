@@ -1,0 +1,21 @@
+{
+  "id": "86",
+  "slug": "fuellog",
+  "name": "Fuel Mileage & Trip Cost Log",
+  "tagline": "Track tank-to-tank km/l mileage, EV charging ₹/km cost, and split highway trip fuel expenses offline.",
+  "category": "utilities",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://fuellog.004044.xyz",
+  "secondaryUrl": "https://fuellog.004044.xyz",
+  "related": [
+    "83",
+    "85",
+    "87"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
